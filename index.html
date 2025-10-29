@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Multiplication Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Multiplication Table Generator</h1>
+    <form id="tableForm">
+      <div class="form-group">
+        <label for="hStart">Enter Horizontal Start:</label>
+        <input type="number" id="hStart" name="hStart" required>
+      </div>
+      <div class="form-group">
+        <label for="hEnd">Enter Horizontal End,</label>
+        <input type="number" id="hEnd" name="hEnd" required>
+      </div>
+      <div class="form-group">
+        <label for="vStart">Enter Vertical Start</label>
+        <input type="number" id="vStart" name="vStart" required>
+      </div>
+      <div class="form-group">
+        <label for="vEnd">Enter Vertical End:</label>
+        <input type="number" id="vEnd" name="vEnd" required>
+      </div>
+      <button type="submit">Generate Table</button>
+    </form>
+
+    <div id="error-message"></div>
+
+    <div id="table-container">
+      <!-- table will be inserted here -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
